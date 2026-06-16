@@ -1,0 +1,70 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Testing
+/coverage
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Build
+/build
+/dist
+/out
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Miscellaneous
+.cache
+.eslintcache
+.nyc_output
+.grunt
+.ruby-version
+.tool-versions
+
+# Uploads
+uploads/
+temp/
+
+# Docker
+.dockerignore
+Docker.log
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
